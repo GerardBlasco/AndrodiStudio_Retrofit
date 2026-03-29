@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">GerardBlasco_RA01_ACT05</string>
+    <string name="activity_01">Activity 01</string>
+    <string name="activity_02">Activity 02</string>
+    <string name="go_back">Go Back</string>
+    <string name="search_post">Search Post</string>
+    <string name="post_id">Post ID...</string>
+    <string name="comments">Comments:</string>
+</resources>
